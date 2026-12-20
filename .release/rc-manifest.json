@@ -1,0 +1,20 @@
+{
+  "version": "1.0.95",
+  "rc": 1,
+  "branch": "rc/1.0.95-rc.1",
+  "baseMaster": "745ebf597de86f1d59efbd068fb5ea2be120c7b4",
+  "baseTag": "v1.0.94",
+  "tasks": [
+    53
+  ],
+  "taskRepository": "ControleOnline/ui-customers",
+  "frozen": true,
+  "repositories": {
+    "ControleOnline/ui-customers": "ca32dac92f464649163edd9727a79c110049aadd"
+  },
+  "sources": {
+    "task-53": "428a82aa108f116f576215e8e955391df1f48c25",
+    "dev": "aebc12fb04974ddbd8dd3105382f0656fff83881",
+    "staging": "3c7ef4cd390cf8b1b5f1c4d2a336dfcfab7898c3"
+  }
+}
