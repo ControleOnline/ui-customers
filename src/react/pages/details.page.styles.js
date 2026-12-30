@@ -28,6 +28,18 @@ const styles = StyleSheet.create({
     color: '#64748B',
     fontWeight: '500',
   },
+  automateButton: {
+    marginTop: 10,
+    paddingHorizontal: 18,
+    paddingVertical: 8,
+    borderRadius: 999,
+    backgroundColor: colors.primary,
+  },
+  automateButtonText: {
+    color: '#fff',
+    fontSize: 14,
+    fontWeight: '700',
+  },
   tabsHeader: {
     flexDirection: 'row',
     backgroundColor: '#fff',
