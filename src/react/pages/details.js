@@ -38,6 +38,7 @@ import {
   buildPeopleLinkReadParams,
 } from '../components/tabs/employeeContacts';
 import styles from './details.page.styles';
+import { buildSupplierAutomationNavigation, isSupplierDetailContext } from './supplierAutomation';
 
 import {
   inlineStyle_299_16,
@@ -502,6 +503,20 @@ const ClientDetails = ({ route, navigation }) => {
         </Text>
 
         <Text style={styles.profileId}>{`ID: ${client.id}`}</Text>
+        {isSupplierDetailContext(detailContext) && (
+          <TouchableOpacity
+            style={styles.automateButton}
+            onPress={() => {
+              const target = buildSupplierAutomationNavigation(client);
+              if (target) {
+                navigation.navigate(...target);
+              }
+            }}>
+            <Text style={styles.automateButtonText}>
+              {global.t?.t('people', 'button', 'automate') || 'Automatizar'}
+            </Text>
+          </TouchableOpacity>
+        )}
       </View>
       <View style={styles.tabsHeader}>
         {tabs.map(tab => (
